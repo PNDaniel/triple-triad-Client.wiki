@@ -30,14 +30,16 @@ http {
 		server_name	<name_of_the_server>;
 		# Where the HTML files are located
 		root <path_to_the_index_folder>;
-		# Route for the index
-		location / {
-			index	index.html index.htm;
-		}
 		# Route for API calls
 		location /api/ {
 			proxy_pass http://backend;
 		}
+		# Route for the index
+		location ~ ^/*$ {
+			index	index.html index.htm;
+		}
+		# Route for 404 page
+		error_page	404	/index.html;
 	}
 }
 ```
