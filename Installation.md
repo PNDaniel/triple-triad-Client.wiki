@@ -5,7 +5,7 @@ You can check software version soon&trade;.
 ## Steps to run locally:
 * Install [git](https://git-scm.com/).
 * Run ```git clone https://github.com/PNDaniel/ttClient.git``` on Git Bash on the folder where you want to save the files.
-* Run ```git checkout development``` if you want to get the code to develop.
+* Run ```git checkout -b development``` if you want to get the code to develop.
 * Install [nginx](http://nginx.org/).
 * Go to the _nginx_ folder and save a copy of the original ```nginx.conf```.
 * Modify ```nginx.conf``` to this:
